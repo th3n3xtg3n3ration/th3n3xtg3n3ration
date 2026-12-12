@@ -19,7 +19,7 @@ Senior Software Engineer with **7+ years of experience** in IT infrastructure, c
 |---|---|
 | **Cloud** | AWS (EC2, Lambda, S3, RDS, VPC, IAM, Route 53, CloudFormation, API Gateway, CloudWatch, Elastic Beanstalk, SQS/SNS, DynamoDB, ElastiCache) |
 | **DevOps & Containers** | Docker, Kubernetes, OpenShift, Terraform, Ansible, GitHub Actions, Jenkins, Azure DevOps |
-| **Languages & Data** | Python, C#, JavaScript, TypeScript (Angular), Shell Scripting, SQL, PL/SQL |
+| **Languages & Data** | Python, C#, Go, JavaScript, TypeScript (Angular), Shell Scripting, SQL, PL/SQL |
 | **AI & ML Tooling** | PyTorch, Hugging Face Transformers, Safetensors, LLM Weight Analysis & Optimization |
 | **Systems & Workflow** | Linux (Ubuntu, RedHat), Windows Server, Git, Jira, Confluence |
 
