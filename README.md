@@ -25,9 +25,10 @@ Senior Software Engineer with **7+ years of experience** in IT infrastructure, c
 
 ---
 
-### Featured Project
+### Featured Projects
 
 - **[WeightLabAI](https://github.com/th3n3xtg3n3ration/WeightLabAI)** — Research platform for LLM weight analysis, generation, pre-training, model merging, quantization, and evaluation.
+- **[Strabon Nano](https://github.com/th3n3xtg3n3ration/strabon-nano)** — Open-source Turkish language model project: a reproducible from-scratch pre-training pipeline, plus post-training of open base models for Turkish chat and code (distillation, Constitutional AI, RLAIF, DPO, GRPO).
 
 ---
 
